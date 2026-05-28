@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Infinity Grau Tech Ultimate</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>∞ Infinity Grau Tech Ultimate</h1>
+
+<p>
+Sistema Empresarial de Assistência Técnica com IA Gemini
+</p>
+
+</header>
+
+<main class="container">
+
+<section class="dashboard">
+
+<div class="box">
+
+<h2>🤖 IA Gemini</h2>
+
+<p>
+Diagnóstico automático inteligente
+</p>
+
+</div>
+
+<div class="box">
+
+<h2>📦 Ordens de Serviço</h2>
+
+<p>
+Sistema profissional empresarial
+</p>
+
+</div>
+
+<div class="box">
+
+<h2>♿ Acessibilidade</h2>
+
+<p>
+Interface moderna e responsiva
+</p>
+
+</div>
+
+</section>
+
+<section class="form-section">
+
+<h2>Criar Ordem de Serviço</h2>
+
+<form id="formOS">
+
+<label>Cliente</label>
+
+<input
+type="text"
+id="cliente"
+required
+>
+
+<label>Telefone</label>
+
+<input
+type="text"
+id="telefone"
+required
+>
+
+<label>Equipamento</label>
+
+<input
+type="text"
+id="equipamento"
+required
+>
+
+<label>Defeito</label>
+
+<textarea
+id="defeito"
+required
+></textarea>
+
+<label>Prioridade</label>
+
+<select id="prioridade">
+
+<option>Baixa</option>
+
+<option>Média</option>
+
+<option>Alta</option>
+
+<option>Crítica</option>
+
+</select>
+
+<label>Previsão de entrega</label>
+
+<input
+type="text"
+id="previsao"
+>
+
+<label>Técnico responsável</label>
+
+<input
+type="text"
+id="tecnico"
+>
+
+<button type="submit">
+
+Criar OS + IA Gemini
+
+</button>
+
+</form>
+
+</section>
+
+<section>
+
+<h2>Ordens de Serviço</h2>
+
+<div id="listaOS"></div>
+
+</section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
